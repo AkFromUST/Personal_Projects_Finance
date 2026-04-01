@@ -1,0 +1,21 @@
+bond_id,issuer,sector,rating,currency,coupon_rate,maturity_date,face_value,position_size,market_price,bond_type
+B001,US Treasury,Government,AAA,USD,0.0250,2028-06-15,1000000,5000000,98.50,government
+B002,US Treasury,Government,AAA,USD,0.0375,2031-03-15,1000000,3000000,96.20,government
+B003,US Treasury,Government,AAA,USD,0.0450,2034-09-15,1000000,4000000,94.80,government
+B004,JP Morgan,Financials,AA,USD,0.0425,2029-12-01,1000000,2500000,97.30,corporate
+B005,Goldman Sachs,Financials,A,USD,0.0500,2030-06-15,1000000,2000000,96.10,corporate
+B006,HSBC Holdings,Financials,AA,USD,0.0475,2032-03-01,1000000,1500000,95.40,corporate
+B007,Apple Inc,Technology,AA,USD,0.0350,2029-09-01,1000000,2000000,97.80,corporate
+B008,Microsoft,Technology,AAA,USD,0.0300,2028-12-15,1000000,3000000,98.90,corporate
+B009,ExxonMobil,Energy,A,USD,0.0550,2031-06-01,1000000,1800000,94.50,corporate
+B010,Chevron,Energy,A,USD,0.0525,2030-09-15,1000000,1200000,95.20,corporate
+B011,Duke Energy,Utilities,BBB,USD,0.0600,2033-03-01,1000000,1500000,93.10,corporate
+B012,Southern Co,Utilities,BBB,USD,0.0575,2032-06-15,1000000,1000000,93.80,corporate
+B013,Pfizer,Healthcare,A,USD,0.0400,2029-03-15,1000000,2200000,97.10,corporate
+B014,Johnson & Johnson,Healthcare,AAA,USD,0.0325,2028-09-01,1000000,2500000,98.60,corporate
+B015,World Bank,Supranational,AAA,USD,0.0280,2029-06-01,1000000,3000000,98.20,green_bond
+B016,EIB Green Bond,Supranational,AAA,USD,0.0310,2031-12-15,1000000,2000000,97.00,green_bond
+B017,Toyota Motor,Industrials,AA,USD,0.0410,2030-03-01,1000000,1800000,96.70,corporate
+B018,Caterpillar,Industrials,A,USD,0.0480,2031-09-15,1000000,1200000,95.50,corporate
+B019,Shell plc,Energy,A,USD,0.0540,2033-06-01,1000000,1600000,93.90,corporate
+B020,NextEra Energy,Utilities,BBB,USD,0.0350,2030-12-01,1000000,2000000,96.50,green_bond
